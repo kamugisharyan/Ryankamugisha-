@@ -1,0 +1,6 @@
+{
+  "name": "Tumwesigye Sharon Akullu Quiz",
+  "description": "An interactive, multi-category quiz game app named Tumwesigye Sharon Akullu featuring trivia challenges, custom quiz creation, score leaderboards, and multiple game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
